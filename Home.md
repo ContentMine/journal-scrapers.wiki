@@ -9,3 +9,4 @@ This wiki collects guides about how the project works, how you can use it, and h
 - [Journal article data collected for ContentMine](data_collected_for_ContentMine)
 - Scraping with quickscrape
 - Contributing new scrapers
+- [Generating tests for your scrapers](Generating tests for your scrapers)
