@@ -20,7 +20,7 @@ To install Ruby and rubygems use RVM:
 To install trollop use rubygems:
 
 ```bash
-rvm install trollop
+gem install trollop
 ```
 
 You also need to have the `quickscrape` scraper installed. See the [quickscrape documentation](https://github.com/ContentMine/quickscrape) for instructions.
