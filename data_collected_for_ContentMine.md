@@ -1,5 +1,7 @@
 Every journal scraper in the collection targets the same data:
 
+Core metadata
+
 - title
 - authors
 - date
@@ -8,6 +10,21 @@ Every journal scraper in the collection targets the same data:
 - issue
 - firstpage
 - description
+
+Creative content
+
+- abstract
 - fulltext HTML
 - fulltext PDF
 - supplementary materials
+- figures
+- figure captions
+
+Connections
+
+- references
+
+Permissions
+
+- license information
+- copyright assignment
