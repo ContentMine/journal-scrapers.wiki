@@ -2,6 +2,8 @@ Every journal scraper in the collection targets the same data:
 
 Core metadata
 
+- publisher
+- journal
 - title
 - authors
 - date
