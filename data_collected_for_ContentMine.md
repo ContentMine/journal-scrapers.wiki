@@ -1,0 +1,9 @@
+https://pubs.acs.org/doi/10.1021/acsami.8b07705
+https://doi.org/10.1021%2Facsami.8b07705
+https://doi.org/10.1021%2Fam502002v
+https://doi.org/10.1021%2Fma502424r
+https://doi.org/10.1002%2Fadma.201404162
+https://doi.org/10.1039%2FC5TA01252J
+https://doi.org/10.1016%2Fj.polymer.2013.05.003
+https://doi.org/10.1021%2Fam100146u
+https://doi.org/10.1039%2FC9TA03601F
